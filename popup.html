@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Auto-Fill Demo</title>
+  <style>
+    body {
+      width: 250px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    h2 {
+      margin-top: 0;
+      color: #4285F4;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #4285F4;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    button:hover {
+      background-color: #3367D6;
+    }
+    .profile {
+      background-color: #f5f5f5;
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 15px;
+    }
+    .profile p {
+      margin: 5px 0;
+    }
+    .label {
+      font-weight: bold;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h2>Form Auto-Fill Demo</h2>
+  
+  <div class="profile">
+    <p><span class="label">Name:</span> <span id="demo-name"></span></p>
+    <p><span class="label">Birthday:</span> <span id="demo-birthday"></span></p>
+    <p><span class="label">Email:</span> <span id="demo-email"></span></p>
+  </div>
+  
+  <button id="fill-button">Fill Form with Demo Data</button>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

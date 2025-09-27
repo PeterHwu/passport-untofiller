@@ -1,0 +1,20 @@
+{
+  "name": "Passport Auto-Fill Demo",
+  "version": "1.0",
+  "description": "Demo extension that auto-fills forms with fake data",
+  "manifest_version": 3,
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
